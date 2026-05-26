@@ -1,0 +1,4 @@
+hello i am file 1 
+heyy i am modified
+fixed a bug 
+main file modification
